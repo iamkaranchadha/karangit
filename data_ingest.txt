@@ -1,4 +1,0 @@
-Hey! I am ingesting the data but in batches ( bug fixed ).
-Karan here ! working on it
-
-i am ingesting big data
