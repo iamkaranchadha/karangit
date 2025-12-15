@@ -1,1 +1,3 @@
-Hey! I am ingesting the data and it is mixed (bug fixed).
+Hey! I am ingesting the data but in batches ( bug fixed ).
+Karan here ! working on it
+
