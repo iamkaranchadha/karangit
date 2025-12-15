@@ -1,2 +1,3 @@
-Hey! I am ingesting the data.
-Karan here ! working on it 
+Hey! I am ingesting the data but in batches ( bug fixed ).
+Karan here ! working on it
+
